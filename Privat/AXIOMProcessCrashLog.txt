@@ -1,0 +1,68 @@
+Timestamp: 03/10/2026 08:45:08
+Operating System: Microsoft Windows NT 10.0.26200.0
+Magnet AXIOM Process Version: 8.0.0.39753
+.NET Version: 4.0.30319.42000
+Installed Languages:
+   Swedish (Sweden)
+Current Locale: en-US
+Number Of Processors: 1
+   Processor 0 Name: Intel(R) Core(TM) Ultra 5 245
+   Processor 0 64-bit Ready: True
+   Processor 0 Cores: 14
+   Processor 0 Logical Processors: 14
+Memory Available: 63.46 GB
+Exception: The process cannot access the file 'C:\Program Files\Magnet Forensics\Magnet AXIOM\AXIOM Process\Active Plugins\PasswareKitEngine.dll' because it is being used by another process.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.File.InternalCopy(String sourceFileName, String destFileName, Boolean overwrite, Boolean checkHost)
+   at System.IO.FileInfo.CopyTo(String destFileName, Boolean overwrite)
+   at Magnet.Io.Files.FileManager.CopyDirectory(String sourceDirectoryPath, String destinationDirectoryPath, Boolean copySubDirectories, Boolean overwriteExistingFiles)
+   at Magnet.Plugins.ShadowCopyInitializer.SetupShadowCopyPlugins(IEnumerable`1 sourcePluginDirectoryPaths, String activePluginDirectoryPath)
+   at Magnet.Plugins.ShadowCopyPluginManager.EnsureShadowCopiesInitialized(IEnumerable`1 sourcePluginDirectoryPaths)
+   at Magnet.Plugins.ShadowCopyPluginManager.InitializePluginRepository[TPluginType](IEnumerable`1 pluginsFolders, Object[] pluginParameters)
+   at Magnet.Presentation.Ief.Wpf.App.<>c__DisplayClass102_0`1.<GetPluginWaitPluginManager>b__0()
+   at System.Threading.Tasks.Task.Execute()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at Magnet.Presentation.Ief.Wpf.App.<App_OnStartup>d__89.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+
+
+Timestamp: 03/10/2026 10:24:31
+Operating System: Microsoft Windows NT 10.0.26200.0
+Magnet AXIOM Process Version: 8.0.0.39753
+.NET Version: 4.0.30319.42000
+Installed Languages:
+   Swedish (Sweden)
+Current Locale: en-US
+Number Of Processors: 1
+   Processor 0 Name: Intel(R) Core(TM) Ultra 5 245
+   Processor 0 64-bit Ready: True
+   Processor 0 Cores: 14
+   Processor 0 Logical Processors: 14
+Memory Available: 63.46 GB
+Exception: Could not find a part of the path 'C:\Program Files\Magnet Forensics\Magnet AXIOM\AXIOM Process\Active Plugins'.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.Directory.DeleteHelper(String fullPath, String userPath, Boolean recursive, Boolean throwOnTopLevelDirectoryNotFound, WIN32_FIND_DATA& data)
+   at System.IO.Directory.Delete(String fullPath, String userPath, Boolean recursive, Boolean checkHost)
+   at Magnet.Io.Files.FileManager.DeleteDirectory(String directoryPath)
+   at Magnet.Plugins.ShadowCopyInitializer.SetupShadowCopyPlugins(IEnumerable`1 sourcePluginDirectoryPaths, String activePluginDirectoryPath)
+   at Magnet.Plugins.ShadowCopyPluginManager.EnsureShadowCopiesInitialized(IEnumerable`1 sourcePluginDirectoryPaths)
+   at Magnet.Plugins.ShadowCopyPluginManager.InitializePluginRepository[TPluginType](IEnumerable`1 pluginsFolders, Object[] pluginParameters)
+   at Magnet.Presentation.Ief.Wpf.App.<>c__DisplayClass102_0`1.<GetPluginWaitPluginManager>b__0()
+   at System.Threading.Tasks.Task.Execute()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at Magnet.Presentation.Ief.Wpf.App.<App_OnStartup>d__89.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Int32 numArgs)
+   at System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Int32 numArgs, Delegate catchHandler)
+
+
